@@ -1,0 +1,15 @@
+table{
+    empty-cells: hide;
+}
+tr>.green{
+    background-color: #A0FFA0;
+}
+tr>.pink{
+    background-color: #FF6666;
+}
+tr>.skyblue{
+    background-color:    #9999FF;
+}
+tr>.yellow{
+        background-color:  #FFFF99;
+}
